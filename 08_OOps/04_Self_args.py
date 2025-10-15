@@ -1,0 +1,13 @@
+class ChaiCup:
+    size = 150 
+    def describe(self):
+        return f"A {self.size}ml Chai Cup"
+
+cup = ChaiCup()
+print(cup.describe())
+print(ChaiCup.describe(cup))
+
+
+cup_two = ChaiCup() 
+cup_two.size = 100
+print(ChaiCup.describe(cup_two))
